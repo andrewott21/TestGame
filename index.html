@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <title>Lumen Reef</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23070b10'/%3E%3Cellipse cx='16' cy='16' rx='10' ry='5' fill='%23e6c48a'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div id="view"></div>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <header class="top">
+      <div class="brand">
+        <p class="eyebrow">Living system</p>
+        <h1>Lumen Reef</h1>
+        <p class="sub">240 gallons · Berlin method</p>
+      </div>
+      <dl class="telemetry">
+        <div>
+          <dt>Temperature</dt>
+          <dd id="temp">78.4°</dd>
+        </div>
+        <div>
+          <dt>pH</dt>
+          <dd id="ph">8.12</dd>
+        </div>
+        <div>
+          <dt>Salinity</dt>
+          <dd id="sal">35.0</dd>
+        </div>
+      </dl>
+    </header>
+
+    <aside id="roster" aria-label="Inhabitants"></aside>
+
+    <p id="hint">Drag to look around · click a fish to follow · F to feed</p>
+
+    <div id="follow" hidden>
+      <span id="follow-name">Following</span>
+      <button id="release" type="button">Release</button>
+    </div>
+
+    <footer class="dock">
+      <button id="feed" type="button">Feed</button>
+      <label class="slider">
+        <span>Light</span>
+        <input id="day" type="range" min="0" max="1000" value="400" aria-label="Time of day" />
+        <em id="day-name">Midday</em>
+      </label>
+      <label class="slider">
+        <span>Flow</span>
+        <input id="flow" type="range" min="0" max="1000" value="420" aria-label="Current strength" />
+      </label>
+      <button id="cycle" type="button" aria-pressed="false">Cycle</button>
+      <button id="sound" type="button" aria-pressed="false">Sound</button>
+    </footer>
+
+    <div id="toast" role="status"></div>
+
+    <div id="veil">
+      <div>
+        <p class="eyebrow">The water is settling</p>
+        <h2>Lumen Reef</h2>
+        <p id="veil-copy">A 240-gallon reef, lit from above.</p>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
