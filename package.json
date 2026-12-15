@@ -1,0 +1,31 @@
+{
+  "name": "reef-tank",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A hyper-realistic reef aquarium you can walk around, feed, and light.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andrewott21/TestGame.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/andrewott21/TestGame/issues"
+  },
+  "homepage": "https://github.com/andrewott21/TestGame#readme",
+  "dependencies": {
+    "@fontsource/fraunces": "^5.3.2",
+    "@fontsource/outfit": "^5.3.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.6"
+  }
+}
